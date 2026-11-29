@@ -1,0 +1,20 @@
+{
+  "name": "worldchangers-neurodata",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A verified, machine-readable catalog of public neurotechnology datasets.",
+  "type": "module",
+  "scripts": {
+    "build:indexes": "node scripts/build-indexes.mjs",
+    "validate": "node scripts/validate-catalog.mjs",
+    "test": "npm run build:indexes && npm run validate && git diff --exit-code -- catalog/index.json catalog/categories"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "devDependencies": {
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1"
+  }
+}

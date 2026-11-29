@@ -1,0 +1,158 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ChonghaoSu/WorldChangers-Neurodata/blob/main/schema/dataset.schema.json",
+  "title": "WorldChangers NeuroData dataset",
+  "description": "Metadata for one publisher-hosted neural dataset.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "category",
+    "description",
+    "modalities",
+    "population",
+    "acquisition",
+    "distribution",
+    "license",
+    "source",
+    "citation",
+    "useCases",
+    "verifiedOn"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "category": {
+      "type": "string",
+      "minLength": 1
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1
+    },
+    "modalities": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "population": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["count", "unit"],
+      "properties": {
+        "count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "unit": {
+          "enum": [
+            "participants",
+            "participant entries",
+            "records",
+            "recordings",
+            "nights"
+          ]
+        }
+      }
+    },
+    "acquisition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["channels", "samplingRate", "electrode"],
+      "properties": {
+        "channels": {
+          "type": ["string", "null"]
+        },
+        "samplingRate": {
+          "type": ["string", "null"]
+        },
+        "electrode": {
+          "type": ["string", "null"]
+        }
+      }
+    },
+    "distribution": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["format", "size", "access", "accessNote"],
+      "properties": {
+        "format": {
+          "type": ["string", "null"]
+        },
+        "size": {
+          "type": ["string", "null"]
+        },
+        "access": {
+          "enum": ["Direct download", "Free account required"]
+        },
+        "accessNote": {
+          "type": ["string", "null"]
+        }
+      }
+    },
+    "license": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "spdx", "url"],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "spdx": {
+          "type": ["string", "null"]
+        },
+        "url": {
+          "type": ["string", "null"],
+          "format": "uri"
+        }
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["url", "version", "doi"],
+      "properties": {
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        "version": {
+          "type": ["string", "null"]
+        },
+        "doi": {
+          "type": ["string", "null"]
+        }
+      }
+    },
+    "citation": {
+      "type": "string",
+      "minLength": 1
+    },
+    "useCases": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "verifiedOn": {
+      "type": "string",
+      "format": "date"
+    }
+  }
+}

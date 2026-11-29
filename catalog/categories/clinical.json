@@ -1,0 +1,290 @@
+[
+  {
+    "id": "openneuro-ds004504",
+    "title": "Alzheimer's & Dementia EEG",
+    "category": "Clinical",
+    "description": "Resting-state EEG from 88 subjects: Alzheimer's disease, frontotemporal dementia, and healthy controls. Raw and preprocessed BIDS data.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 88,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "19",
+      "samplingRate": "500 Hz",
+      "electrode": "10-20"
+    },
+    "distribution": {
+      "format": "BIDS",
+      "size": "~5.4 GB",
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC0",
+      "spdx": "CC0-1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "source": {
+      "url": "https://openneuro.org/datasets/ds004504",
+      "version": null,
+      "doi": null
+    },
+    "citation": "Miltiadous, A. et al. A Dataset of Scalp EEG Recordings of Alzheimer's Disease, Frontotemporal Dementia and Healthy Subjects. Data 8(6):95, 2023.",
+    "useCases": [
+      "Dementia classification",
+      "Biomarker discovery",
+      "Neurodegeneration research"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "physionet-chbmit",
+    "title": "CHB-MIT Scalp EEG",
+    "category": "Clinical",
+    "description": "Long-term scalp EEG from 22 pediatric subjects with intractable seizures at Children's Hospital Boston. Widely used for seizure detection and prediction.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 22,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "23",
+      "samplingRate": "256 Hz",
+      "electrode": "10-20"
+    },
+    "distribution": {
+      "format": "EDF",
+      "size": "~40 GB",
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "ODC-By v1.0",
+      "spdx": "ODC-By-1.0",
+      "url": "https://opendatacommons.org/licenses/by/1-0/"
+    },
+    "source": {
+      "url": "https://physionet.org/content/chbmit/1.0.0/",
+      "version": "1.0.0",
+      "doi": null
+    },
+    "citation": "Shoeb, A.H. Application of Machine Learning to Epileptic Seizure Onset Detection and Treatment. PhD Thesis, MIT, 2009.",
+    "useCases": [
+      "Seizure detection",
+      "Seizure prediction",
+      "Anomaly detection"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "openneuro-ds004752",
+    "title": "Epilepsy Working Memory iEEG + Scalp EEG",
+    "category": "Clinical",
+    "description": "Simultaneous intracranial and scalp EEG from 15 epilepsy patients performing a verbal working-memory task.",
+    "modalities": [
+      "Scalp EEG",
+      "iEEG"
+    ],
+    "population": {
+      "count": 15,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "8–80",
+      "samplingRate": "200–4096 Hz",
+      "electrode": "10-20 + iEEG"
+    },
+    "distribution": {
+      "format": "BIDS",
+      "size": "~10.2 GB",
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC0",
+      "spdx": "CC0-1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "source": {
+      "url": "https://openneuro.org/datasets/ds004752",
+      "version": null,
+      "doi": null
+    },
+    "citation": "Dimakopoulos, G. et al. Simultaneous iEEG-scalp EEG during a verbal working-memory task. OpenNeuro ds004752.",
+    "useCases": [
+      "Working memory research",
+      "Intracranial EEG analysis",
+      "Source localization"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "openneuro-hbn-eeg",
+    "title": "Healthy Brain Network EEG",
+    "category": "Clinical",
+    "description": "The first HBN-EEG BIDS release: transdiagnostic pediatric EEG with rest and six cognitive tasks, linked by participant identifiers to the broader Healthy Brain Network.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 136,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "129",
+      "samplingRate": "500 Hz",
+      "electrode": "HydroCel 128"
+    },
+    "distribution": {
+      "format": "BIDS",
+      "size": null,
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC BY-SA 4.0",
+      "spdx": "CC-BY-SA-4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "source": {
+      "url": "https://openneuro.org/datasets/ds005505",
+      "version": null,
+      "doi": null
+    },
+    "citation": "Shirazi, S.Y. et al. HBN-EEG: The FAIR implementation of the Healthy Brain Network electrophysiology data. OpenNeuro ds005505.",
+    "useCases": [
+      "Developmental neuroscience",
+      "Pediatric mental health",
+      "Large-scale EEG modeling"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "zenodo-neonatal-seizure",
+    "title": "Helsinki Neonatal Seizure EEG",
+    "category": "Clinical",
+    "description": "Multi-channel EEG from 79 term neonates in NICU, independently annotated for seizures by three experts. The main public reference set for neonatal seizure detection.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 79,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "19",
+      "samplingRate": "256 Hz",
+      "electrode": "10-20"
+    },
+    "distribution": {
+      "format": "EDF",
+      "size": null,
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC BY 4.0",
+      "spdx": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "source": {
+      "url": "https://zenodo.org/records/2547147",
+      "version": null,
+      "doi": null
+    },
+    "citation": "Stevenson, N.J., Tapani, K., Lauronen, L. & Vanhatalo, S. A dataset of neonatal EEG recordings with seizure annotations. Sci Data 6, 190039, 2019.",
+    "useCases": [
+      "Neonatal seizure detection",
+      "Inter-observer agreement",
+      "NICU EEG analysis"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "openneuro-ds003490",
+    "title": "Parkinson's Auditory Oddball EEG",
+    "category": "Clinical",
+    "description": "64-channel EEG from 25 Parkinson's patients and 25 matched controls during an auditory oddball task and rest, including ON/OFF medication sessions.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 50,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "64",
+      "samplingRate": "512 Hz",
+      "electrode": "10-10"
+    },
+    "distribution": {
+      "format": "BIDS",
+      "size": "~5.9 GB",
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC0",
+      "spdx": "CC0-1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "source": {
+      "url": "https://openneuro.org/datasets/ds003490",
+      "version": null,
+      "doi": null
+    },
+    "citation": "Cavanagh, J.F. EEG: Parkinson's disease auditory oddball and resting state. OpenNeuro ds003490, 2021.",
+    "useCases": [
+      "Parkinson's disease biomarkers",
+      "Auditory P300 analysis",
+      "Neurodegeneration research"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "physionet-siena-scalp",
+    "title": "Siena Scalp EEG",
+    "category": "Clinical",
+    "description": "Long-term scalp EEG from 14 epilepsy patients at the University of Siena, with annotated seizure events.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 14,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "20–29",
+      "samplingRate": "512 Hz",
+      "electrode": "10-20"
+    },
+    "distribution": {
+      "format": "EDF",
+      "size": "20.3 GB",
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC BY 4.0",
+      "spdx": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "source": {
+      "url": "https://physionet.org/content/siena-scalp-eeg/1.0.0/",
+      "version": "1.0.0",
+      "doi": null
+    },
+    "citation": "Detti, P. et al. EEG Synchronization Analysis for Seizure Prediction. Processes 8(7):846, 2020.",
+    "useCases": [
+      "Seizure prediction",
+      "Epilepsy monitoring",
+      "Clinical EEG analysis"
+    ],
+    "verifiedOn": "2026-11-29"
+  }
+]

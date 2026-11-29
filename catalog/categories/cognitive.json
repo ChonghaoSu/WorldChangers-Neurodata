@@ -1,0 +1,333 @@
+[
+  {
+    "id": "physionet-eegmat",
+    "title": "EEG During Mental Arithmetic",
+    "category": "Cognitive",
+    "description": "Recordings from 36 healthy subjects at rest and during serial subtraction. Useful for cognitive-load and mental-state classification.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 36,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "23",
+      "samplingRate": "500 Hz",
+      "electrode": "10-20"
+    },
+    "distribution": {
+      "format": "EDF",
+      "size": "175.1 MB",
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "ODC-By v1.0",
+      "spdx": "ODC-By-1.0",
+      "url": "https://opendatacommons.org/licenses/by/1-0/"
+    },
+    "source": {
+      "url": "https://physionet.org/content/eegmat/1.0.0/",
+      "version": "1.0.0",
+      "doi": null
+    },
+    "citation": "Zyma, I. et al. Electroencephalograms during Mental Arithmetic Task Performance. Data 4(1):14, 2019.",
+    "useCases": [
+      "Cognitive load detection",
+      "Mental state classification",
+      "Workload assessment"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "erp-core",
+    "title": "ERP CORE",
+    "category": "Cognitive",
+    "description": "Optimized paradigms and example EEG from 40 adults covering seven canonical ERP components: N170, MMN, N2pc, N400, P3, LRP, and ERN — with processing pipelines.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 40,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "33",
+      "samplingRate": "1024 Hz",
+      "electrode": "10-20"
+    },
+    "distribution": {
+      "format": "BDF / EEGLAB",
+      "size": null,
+      "access": "Direct download",
+      "accessNote": "The OSF project metadata lists CC BY 4.0, while the project wiki and distributed license specify CC BY-SA 4.0; this catalog records the more restrictive shipped license."
+    },
+    "license": {
+      "name": "CC BY-SA 4.0",
+      "spdx": "CC-BY-SA-4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "source": {
+      "url": "https://osf.io/thsqg/",
+      "version": null,
+      "doi": null
+    },
+    "citation": "Kappenman, E.S. et al. ERP CORE: An open resource for human event-related potential research. NeuroImage 225:117465, 2021.",
+    "useCases": [
+      "ERP analysis",
+      "P300 / N400 benchmarks",
+      "Method comparison"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "lemon-eeg",
+    "title": "LEMON Mind–Brain–Body",
+    "category": "Cognitive",
+    "description": "A healthy-aging reference cohort with resting EEG, multimodal MRI, cognition, emotion, and peripheral physiology from young and older adults.",
+    "modalities": [
+      "EEG",
+      "MRI",
+      "Behavior",
+      "Physiology"
+    ],
+    "population": {
+      "count": 216,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "62",
+      "samplingRate": "2500 Hz raw / 250 Hz processed",
+      "electrode": "10-10"
+    },
+    "distribution": {
+      "format": "BrainVision / EEGLAB",
+      "size": null,
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC BY 4.0",
+      "spdx": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "source": {
+      "url": "https://ftp2.gwdg.de/pub/misc/MPI-Leipzig_Mind-Brain-Body-LEMON/",
+      "version": null,
+      "doi": null
+    },
+    "citation": "Babayan, A. et al. A mind-brain-body dataset of MRI, EEG, cognition, emotion, and peripheral physiology in young and old adults. Scientific Data 6:180308, 2019.",
+    "useCases": [
+      "Healthy aging",
+      "Resting-state EEG",
+      "Multimodal brain modeling"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "openneuro-ds004395",
+    "title": "PEERS Memory EEG",
+    "category": "Cognitive",
+    "description": "Penn Electrophysiology of Encoding and Retrieval Study: 364 participants, roughly 6,480 memory sessions, and heterogeneous high-density EEG systems.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 364,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "129–272",
+      "samplingRate": "250–2048 Hz",
+      "electrode": "Geodesic / BioSemi"
+    },
+    "distribution": {
+      "format": "BIDS",
+      "size": "~8.7–9.6 TB",
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC0",
+      "spdx": "CC0-1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "source": {
+      "url": "https://openneuro.org/datasets/ds004395",
+      "version": null,
+      "doi": null
+    },
+    "citation": "Kahana, M.J. et al. The Penn Electrophysiology of Encoding and Retrieval Study. OpenNeuro ds004395, 2023.",
+    "useCases": [
+      "Memory encoding and retrieval",
+      "Subsequent-memory effects",
+      "High-density EEG"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "openneuro-ds004148",
+    "title": "Resting & Cognitive State EEG",
+    "category": "Cognitive",
+    "description": "High-density EEG from 60 subjects across repeated sessions of rest and cognitive tasks, designed for test–retest reliability.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 60,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "64",
+      "samplingRate": "500 Hz",
+      "electrode": "10-10"
+    },
+    "distribution": {
+      "format": "BIDS",
+      "size": "~93 GB",
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC0",
+      "spdx": "CC0-1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "source": {
+      "url": "https://openneuro.org/datasets/ds004148",
+      "version": null,
+      "doi": null
+    },
+    "citation": "Wang, C. et al. A test-retest resting, and cognitive state EEG dataset. Sci Data 9, 566, 2022.",
+    "useCases": [
+      "Resting-state analysis",
+      "Cognitive load classification",
+      "Test-retest reliability"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "stew-workload",
+    "title": "STEW Workload EEG",
+    "category": "Cognitive",
+    "description": "Raw EEG from 48 subjects at rest and during the SIMKAP multitasking test, with self-rated mental workload. Recorded on a 14-channel Emotiv EPOC.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 48,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "14",
+      "samplingRate": "128 Hz",
+      "electrode": "Emotiv EPOC"
+    },
+    "distribution": {
+      "format": "TXT",
+      "size": null,
+      "access": "Free account required",
+      "accessNote": "IEEE DataPort requires sign-in; the publisher does not state a Creative Commons version on the public landing page."
+    },
+    "license": {
+      "name": "CC BY",
+      "spdx": null,
+      "url": null
+    },
+    "source": {
+      "url": "https://ieee-dataport.org/open-access/stew-simultaneous-task-eeg-workload-dataset",
+      "version": null,
+      "doi": "10.21227/44r8-ya50"
+    },
+    "citation": "Lim, W.L., Sourina, O. & Wang, L. STEW: Simultaneous Task EEG Workload Dataset. IEEE Dataport, 2018.",
+    "useCases": [
+      "Cognitive workload detection",
+      "Consumer-headset BCI",
+      "Multitasking assessment"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "openneuro-ds003825",
+    "title": "THINGS-EEG",
+    "category": "Cognitive",
+    "description": "Rapid visual presentation EEG from 50 subjects viewing 22,248 images across 1,854 object concepts in the THINGS stimulus set. Built for neural decoding of object recognition.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 50,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "63",
+      "samplingRate": "1000 Hz",
+      "electrode": "10-20"
+    },
+    "distribution": {
+      "format": "BIDS",
+      "size": "55.5 GB",
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC0",
+      "spdx": "CC0-1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "source": {
+      "url": "https://openneuro.org/datasets/ds003825",
+      "version": null,
+      "doi": null
+    },
+    "citation": "Grootswagers, T. et al. Human EEG recordings for 22,248 images from the THINGS database. OpenNeuro ds003825, 2021.",
+    "useCases": [
+      "Visual decoding",
+      "Object recognition",
+      "RSVP / multivariate EEG"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "things-eeg2",
+    "title": "THINGS-EEG2",
+    "category": "Cognitive",
+    "description": "High-temporal-resolution EEG from 10 subjects viewing 16,740 THINGS images with many repetitions on a held-out test set. A core open set for image-to-EEG decoding.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 10,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "63",
+      "samplingRate": "1000 Hz",
+      "electrode": "10-20"
+    },
+    "distribution": {
+      "format": "EEGLAB / NPY",
+      "size": null,
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC BY 4.0",
+      "spdx": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "source": {
+      "url": "https://osf.io/3jk45/",
+      "version": null,
+      "doi": null
+    },
+    "citation": "Gifford, A.T., Dwivedi, K., Roig, G. & Cichy, R.M. A large and rich EEG dataset for human object recognition. NeuroImage 264:119754, 2022.",
+    "useCases": [
+      "Image reconstruction from EEG",
+      "Visual decoding",
+      "Representational similarity"
+    ],
+    "verifiedOn": "2026-11-29"
+  }
+]

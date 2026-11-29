@@ -1,0 +1,43 @@
+[
+  {
+    "id": "gin-high-gamma",
+    "title": "High-Gamma Motor Execution",
+    "category": "Motor execution",
+    "description": "High-density EEG from 14 participants performing left-hand, right-hand, feet, and rest trials; a standard deep-learning benchmark for movement decoding.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 14,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "128",
+      "samplingRate": "500 Hz",
+      "electrode": "10-5"
+    },
+    "distribution": {
+      "format": "EDF",
+      "size": null,
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC BY 4.0",
+      "spdx": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "source": {
+      "url": "https://web.gin.g-node.org/robintibor/high-gamma-dataset/",
+      "version": null,
+      "doi": null
+    },
+    "citation": "Schirrmeister, R.T. et al. Deep learning with convolutional neural networks for EEG decoding and visualization. Human Brain Mapping 38:5391–5420, 2017.",
+    "useCases": [
+      "Motor execution decoding",
+      "Deep-learning benchmarks",
+      "High-gamma analysis"
+    ],
+    "verifiedOn": "2026-11-29"
+  }
+]

@@ -1,0 +1,84 @@
+[
+  {
+    "id": "nemar-faced",
+    "title": "FACED Affective EEG",
+    "category": "Emotion",
+    "description": "A large affective-computing dataset from 123 participants viewing 28 emotion-eliciting videos across nine emotion categories.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 123,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "32",
+      "samplingRate": "1000 Hz raw / 250 Hz processed",
+      "electrode": "10-20"
+    },
+    "distribution": {
+      "format": "BDF / MAT / BIDS",
+      "size": "31.4 GB",
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC BY 4.0",
+      "spdx": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "source": {
+      "url": "https://nemar.org/dataset/nm000112",
+      "version": "1.1.4",
+      "doi": "10.82901/nemar.nm000112"
+    },
+    "citation": "Chen, J. et al. A large finer-grained affective computing EEG dataset. Scientific Data 10, 740, 2023.",
+    "useCases": [
+      "Emotion recognition",
+      "Passive BCI",
+      "Cross-subject affect decoding"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "openneuro-ds003004",
+    "title": "Imagined Emotion EEG",
+    "category": "Emotion",
+    "description": "High-density EEG from 34 subjects during guided imagery covering 15 target emotions.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 34,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "134–235",
+      "samplingRate": "256 Hz",
+      "electrode": "HydroCel 256"
+    },
+    "distribution": {
+      "format": "BIDS",
+      "size": "~36 GB",
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC0",
+      "spdx": "CC0-1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "source": {
+      "url": "https://openneuro.org/datasets/ds003004",
+      "version": null,
+      "doi": null
+    },
+    "citation": "Onton, J. & Makeig, S. An EEG dataset of imagined emotions using guided imagery. OpenNeuro ds003004.",
+    "useCases": [
+      "Emotion recognition",
+      "Affective computing",
+      "High-density EEG analysis"
+    ],
+    "verifiedOn": "2026-11-29"
+  }
+]

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: >-
+  Please cite the WorldChangers NeuroData catalog and the original publication
+  for every dataset you use.
+type: dataset
+title: WorldChangers NeuroData Catalog
+version: 1.0.0
+date-released: 2026-11-29
+authors:
+  - name: WorldChangers
+repository-code: https://github.com/ChonghaoSu/WorldChangers-Neurodata
+url: https://www.worldchangers.network/neurodata
+license: CC0-1.0
+keywords:
+  - brain-computer interface
+  - BCI
+  - EEG
+  - iEEG
+  - neurotechnology
+  - open data

@@ -1,0 +1,65 @@
+{
+  "name": "WorldChangers NeuroData Catalog",
+  "schemaVersion": "1.0.0",
+  "datasetCount": 34,
+  "categoryCount": 9,
+  "updatedOn": "2026-11-29",
+  "datasets": "datasets.json",
+  "schema": "../schema/dataset.schema.json",
+  "categories": [
+    {
+      "id": "bci",
+      "title": "BCI",
+      "datasetCount": 5,
+      "path": "categories/bci.json"
+    },
+    {
+      "id": "clinical",
+      "title": "Clinical",
+      "datasetCount": 7,
+      "path": "categories/clinical.json"
+    },
+    {
+      "id": "cognitive",
+      "title": "Cognitive",
+      "datasetCount": 8,
+      "path": "categories/cognitive.json"
+    },
+    {
+      "id": "emotion",
+      "title": "Emotion",
+      "datasetCount": 2,
+      "path": "categories/emotion.json"
+    },
+    {
+      "id": "motor-execution",
+      "title": "Motor execution",
+      "datasetCount": 1,
+      "path": "categories/motor-execution.json"
+    },
+    {
+      "id": "motor-imagery",
+      "title": "Motor imagery",
+      "datasetCount": 3,
+      "path": "categories/motor-imagery.json"
+    },
+    {
+      "id": "multimodal",
+      "title": "Multimodal",
+      "datasetCount": 3,
+      "path": "categories/multimodal.json"
+    },
+    {
+      "id": "sleep",
+      "title": "Sleep",
+      "datasetCount": 4,
+      "path": "categories/sleep.json"
+    },
+    {
+      "id": "speech",
+      "title": "Speech",
+      "datasetCount": 1,
+      "path": "categories/speech.json"
+    }
+  ]
+}
