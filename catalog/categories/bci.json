@@ -1,0 +1,208 @@
+[
+  {
+    "id": "nemar-burst-cvep",
+    "title": "Burst c-VEP BCI",
+    "category": "BCI",
+    "description": "A four-class visual BCI dataset comparing conventional m-sequence code-modulated VEP with burst c-VEP stimulation.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 12,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "32",
+      "samplingRate": "500 Hz",
+      "electrode": "10-20"
+    },
+    "distribution": {
+      "format": "BIDS",
+      "size": "~160 MB",
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC BY 4.0",
+      "spdx": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "source": {
+      "url": "https://nemar.org/dataset/nm000163",
+      "version": null,
+      "doi": "10.82901/nemar.nm000163"
+    },
+    "citation": "Castillos, K.C. et al. Burst c-VEP based BCI: Optimizing stimulus design for enhanced classification with minimal calibration data. NeuroImage 284:120446, 2023.",
+    "useCases": [
+      "Code-modulated VEP",
+      "Low-calibration BCI",
+      "Visual spellers"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "nemar-m3cv",
+    "title": "M3CV Multi-Task EEG",
+    "category": "BCI",
+    "description": "Two-day recordings from 95 adults spanning rest, motor execution, P300, SSVEP, and auditory, visual, and somatosensory evoked responses in one cohort.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 95,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "64",
+      "samplingRate": "250 Hz",
+      "electrode": "10-10"
+    },
+    "distribution": {
+      "format": "BIDS",
+      "size": "21.6 GB",
+      "access": "Direct download",
+      "accessNote": "This NEMAR release reconstructs pseudo-continuous BIDS EEG from distributed pre-epoched, preprocessed 250 Hz files."
+    },
+    "license": {
+      "name": "CC BY 4.0",
+      "spdx": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "source": {
+      "url": "https://nemar.org/dataset/nm000166",
+      "version": "1.0.0",
+      "doi": "10.82901/nemar.nm000166"
+    },
+    "citation": "Huang, G. et al. M3CV: A multi-subject, multi-session, and multi-task database for EEG-based biometrics challenge. NeuroImage 264:119666, 2022.",
+    "useCases": [
+      "Multi-task representation learning",
+      "EEG biometrics",
+      "Cross-session generalization"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "physionet-mamem-ssvep",
+    "title": "MAMEM SSVEP Database",
+    "category": "BCI",
+    "description": "256-channel and Emotiv EEG from 11 subjects during flickering-light SSVEP experiments across three protocols. A standard open corpus for visual-evoked BCI.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 11,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "256 / 14",
+      "samplingRate": "250 / 128 Hz",
+      "electrode": "10-20 / Emotiv"
+    },
+    "distribution": {
+      "format": "WFDB",
+      "size": "5.1 GB",
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "ODC-By v1.0",
+      "spdx": "ODC-By-1.0",
+      "url": "https://opendatacommons.org/licenses/by/1-0/"
+    },
+    "source": {
+      "url": "https://physionet.org/content/mssvepdb/1.0.0/",
+      "version": "1.0.0",
+      "doi": null
+    },
+    "citation": "Oikonomou, V.P. et al. Comparative evaluation of state-of-the-art algorithms for SSVEP-based BCIs. arXiv:1602.00904, 2016.",
+    "useCases": [
+      "SSVEP BCI",
+      "Visual evoked potentials",
+      "Consumer-headset comparison"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "gigadb-openbmi",
+    "title": "OpenBMI EEG Dataset",
+    "category": "BCI",
+    "description": "A two-session dataset from the same 54 participants across motor imagery, P300 speller, and SSVEP paradigms, with EEG and EMG for cross-paradigm and transfer-learning research.",
+    "modalities": [
+      "EEG",
+      "EMG"
+    ],
+    "population": {
+      "count": 54,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "62 EEG + 4 EMG",
+      "samplingRate": "1000 Hz",
+      "electrode": "10-20"
+    },
+    "distribution": {
+      "format": "MAT",
+      "size": null,
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC0 1.0",
+      "spdx": "CC0-1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "source": {
+      "url": "https://doi.org/10.5524/100542",
+      "version": null,
+      "doi": "10.5524/100542"
+    },
+    "citation": "Lee, M. et al. EEG dataset and OpenBMI toolbox for three BCI paradigms. GigaScience 8(5):giz002, 2019.",
+    "useCases": [
+      "Cross-paradigm BCI",
+      "Cross-session transfer",
+      "Motor imagery / P300 / SSVEP"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "physionet-bigp3bci",
+    "title": "P300 BCI Speller (bigP3BCI)",
+    "category": "BCI",
+    "description": "A harmonized P300 speller corpus with approximately 267 unique participants and 326 study participations across 20 studies.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 267,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "Varies by study",
+      "samplingRate": "256 Hz",
+      "electrode": "Study-specific"
+    },
+    "distribution": {
+      "format": "EDF+",
+      "size": "44.6 GB",
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC BY 4.0",
+      "spdx": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "source": {
+      "url": "https://physionet.org/content/bigp3bci/1.0.0/",
+      "version": "1.0.0",
+      "doi": "10.13026/0byy-ry86"
+    },
+    "citation": "Mainsah, B. et al. bigP3BCI: An Open, Diverse and Machine Learning Ready P300-based Brain-Computer Interface Dataset. PhysioNet, 2025.",
+    "useCases": [
+      "P300 speller BCI",
+      "Event-related potential analysis",
+      "Assistive technology"
+    ],
+    "verifiedOn": "2026-11-29"
+  }
+]

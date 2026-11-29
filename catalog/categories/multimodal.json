@@ -1,0 +1,129 @@
+[
+  {
+    "id": "dandi-ajile12",
+    "title": "AJILE12 Naturalistic iEEG + Pose",
+    "category": "Multimodal",
+    "description": "Long-term intracranial recordings and synchronized upper-body pose from 12 epilepsy-monitoring participants moving naturally during 55 inpatient days.",
+    "modalities": [
+      "ECoG",
+      "Video pose"
+    ],
+    "population": {
+      "count": 12,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "≥64 ECoG",
+      "samplingRate": "500 Hz",
+      "electrode": "Participant-specific ECoG"
+    },
+    "distribution": {
+      "format": "NWB",
+      "size": "845.9 GB",
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC BY 4.0",
+      "spdx": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "source": {
+      "url": "https://dandiarchive.org/dandiset/000055",
+      "version": "0.261123.1703",
+      "doi": "10.48324/dandi.000055/0.261123.1703"
+    },
+    "citation": "Peterson, S.M. et al. AJILE12: Long-term naturalistic human intracranial neural recordings and pose. Scientific Data 9, 184, 2022.",
+    "useCases": [
+      "Naturalistic movement decoding",
+      "Intracranial BCI",
+      "Neural-to-pose modeling"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "synapse-eye-bci",
+    "title": "Eye-BCI Multimodal Dataset",
+    "category": "Multimodal",
+    "description": "Synchronized EEG, eye tracking, and high-speed video from 31 participants performing motor imagery, motor execution, P300, and SSVEP tasks across 63 sessions.",
+    "modalities": [
+      "EEG",
+      "Eye tracking",
+      "Video"
+    ],
+    "population": {
+      "count": 31,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "62 EEG + EOG + 2 EMG",
+      "samplingRate": "1000 Hz",
+      "electrode": "10-10"
+    },
+    "distribution": {
+      "format": "CSV",
+      "size": null,
+      "access": "Free account required",
+      "accessNote": "Synapse may require a free account before files can be downloaded."
+    },
+    "license": {
+      "name": "CC0 1.0",
+      "spdx": "CC0-1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "source": {
+      "url": "https://www.synapse.org/Synapse:syn64005218",
+      "version": null,
+      "doi": null
+    },
+    "citation": "Guttmann-Flury, E., Sheng, X. & Zhu, X. Dataset combining EEG, eye-tracking, and high-speed video for ocular activity analysis across BCI paradigms. Scientific Data 12, 587, 2025.",
+    "useCases": [
+      "Ocular artifact modeling",
+      "Multimodal BCI",
+      "Cross-paradigm transfer"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "tu-berlin-hybrid-eeg-nirs",
+    "title": "Hybrid EEG–fNIRS BCI",
+    "category": "Multimodal",
+    "description": "Simultaneous EEG and fNIRS from 29 participants during motor imagery and mental arithmetic, designed for single-trial hybrid BCI classification.",
+    "modalities": [
+      "EEG",
+      "fNIRS"
+    ],
+    "population": {
+      "count": 29,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "30 EEG + 36 fNIRS",
+      "samplingRate": "200 Hz EEG / 10 Hz fNIRS",
+      "electrode": "10-5 EEG + prefrontal/motor fNIRS"
+    },
+    "distribution": {
+      "format": "MAT",
+      "size": null,
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "GPL-3.0",
+      "spdx": "GPL-3.0-only",
+      "url": "https://www.gnu.org/licenses/gpl-3.0.html"
+    },
+    "source": {
+      "url": "https://doc.ml.tu-berlin.de/hBCI/",
+      "version": null,
+      "doi": null
+    },
+    "citation": "Shin, J. et al. Open Access Dataset for EEG+NIRS Single-Trial Classification. IEEE TNSRE 25(10):1735–1745, 2017.",
+    "useCases": [
+      "Hybrid BCI",
+      "Multimodal fusion",
+      "Motor imagery / mental arithmetic"
+    ],
+    "verifiedOn": "2026-11-29"
+  }
+]

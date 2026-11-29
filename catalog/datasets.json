@@ -1,0 +1,1419 @@
+[
+  {
+    "id": "physionet-sleep-edf",
+    "title": "Sleep-EDF Database Expanded",
+    "category": "Sleep",
+    "description": "197 whole-night polysomnographic recordings from 78 healthy subjects, with expert-scored hypnograms. The standard open benchmark for automated sleep staging.",
+    "modalities": [
+      "EEG",
+      "EOG",
+      "EMG",
+      "PSG"
+    ],
+    "population": {
+      "count": 78,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "2 EEG (+ EOG, EMG)",
+      "samplingRate": "100 Hz",
+      "electrode": "Fpz-Cz / Pz-Oz"
+    },
+    "distribution": {
+      "format": "EDF",
+      "size": "~8.1 GB",
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "ODC-By v1.0",
+      "spdx": "ODC-By-1.0",
+      "url": "https://opendatacommons.org/licenses/by/1-0/"
+    },
+    "source": {
+      "url": "https://physionet.org/content/sleep-edfx/1.0.0/",
+      "version": "1.0.0",
+      "doi": null
+    },
+    "citation": "Kemp, B. et al. Analysis of a sleep-dependent neuronal feedback loop. IEEE-BME 47(9):1185–1194, 2000.",
+    "useCases": [
+      "Automated sleep staging",
+      "Sleep disorder research",
+      "Polysomnography analysis"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "physionet-eegmmidb",
+    "title": "EEG Motor Movement / Imagery",
+    "category": "Motor imagery",
+    "description": "Over 1,500 EEG recordings from 109 volunteers performing motor movement and motor imagery with BCI2000. A core public benchmark for decoding intended movement.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 109,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "64",
+      "samplingRate": "160 Hz",
+      "electrode": "10-10"
+    },
+    "distribution": {
+      "format": "EDF+",
+      "size": "~3.4 GB",
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "ODC-By v1.0",
+      "spdx": "ODC-By-1.0",
+      "url": "https://opendatacommons.org/licenses/by/1-0/"
+    },
+    "source": {
+      "url": "https://physionet.org/content/eegmmidb/1.0.0/",
+      "version": "1.0.0",
+      "doi": null
+    },
+    "citation": "Schalk, G. et al. BCI2000: A General-Purpose Brain-Computer Interface (BCI) System. IEEE Trans Biomed Eng 51(6):1034–1043, 2004.",
+    "useCases": [
+      "Motor imagery classification",
+      "BCI development",
+      "Neural decoding"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "physionet-chbmit",
+    "title": "CHB-MIT Scalp EEG",
+    "category": "Clinical",
+    "description": "Long-term scalp EEG from 22 pediatric subjects with intractable seizures at Children's Hospital Boston. Widely used for seizure detection and prediction.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 22,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "23",
+      "samplingRate": "256 Hz",
+      "electrode": "10-20"
+    },
+    "distribution": {
+      "format": "EDF",
+      "size": "~40 GB",
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "ODC-By v1.0",
+      "spdx": "ODC-By-1.0",
+      "url": "https://opendatacommons.org/licenses/by/1-0/"
+    },
+    "source": {
+      "url": "https://physionet.org/content/chbmit/1.0.0/",
+      "version": "1.0.0",
+      "doi": null
+    },
+    "citation": "Shoeb, A.H. Application of Machine Learning to Epileptic Seizure Onset Detection and Treatment. PhD Thesis, MIT, 2009.",
+    "useCases": [
+      "Seizure detection",
+      "Seizure prediction",
+      "Anomaly detection"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "physionet-bigp3bci",
+    "title": "P300 BCI Speller (bigP3BCI)",
+    "category": "BCI",
+    "description": "A harmonized P300 speller corpus with approximately 267 unique participants and 326 study participations across 20 studies.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 267,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "Varies by study",
+      "samplingRate": "256 Hz",
+      "electrode": "Study-specific"
+    },
+    "distribution": {
+      "format": "EDF+",
+      "size": "44.6 GB",
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC BY 4.0",
+      "spdx": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "source": {
+      "url": "https://physionet.org/content/bigp3bci/1.0.0/",
+      "version": "1.0.0",
+      "doi": "10.13026/0byy-ry86"
+    },
+    "citation": "Mainsah, B. et al. bigP3BCI: An Open, Diverse and Machine Learning Ready P300-based Brain-Computer Interface Dataset. PhysioNet, 2025.",
+    "useCases": [
+      "P300 speller BCI",
+      "Event-related potential analysis",
+      "Assistive technology"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "physionet-eegmat",
+    "title": "EEG During Mental Arithmetic",
+    "category": "Cognitive",
+    "description": "Recordings from 36 healthy subjects at rest and during serial subtraction. Useful for cognitive-load and mental-state classification.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 36,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "23",
+      "samplingRate": "500 Hz",
+      "electrode": "10-20"
+    },
+    "distribution": {
+      "format": "EDF",
+      "size": "175.1 MB",
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "ODC-By v1.0",
+      "spdx": "ODC-By-1.0",
+      "url": "https://opendatacommons.org/licenses/by/1-0/"
+    },
+    "source": {
+      "url": "https://physionet.org/content/eegmat/1.0.0/",
+      "version": "1.0.0",
+      "doi": null
+    },
+    "citation": "Zyma, I. et al. Electroencephalograms during Mental Arithmetic Task Performance. Data 4(1):14, 2019.",
+    "useCases": [
+      "Cognitive load detection",
+      "Mental state classification",
+      "Workload assessment"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "physionet-siena-scalp",
+    "title": "Siena Scalp EEG",
+    "category": "Clinical",
+    "description": "Long-term scalp EEG from 14 epilepsy patients at the University of Siena, with annotated seizure events.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 14,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "20–29",
+      "samplingRate": "512 Hz",
+      "electrode": "10-20"
+    },
+    "distribution": {
+      "format": "EDF",
+      "size": "20.3 GB",
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC BY 4.0",
+      "spdx": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "source": {
+      "url": "https://physionet.org/content/siena-scalp-eeg/1.0.0/",
+      "version": "1.0.0",
+      "doi": null
+    },
+    "citation": "Detti, P. et al. EEG Synchronization Analysis for Seizure Prediction. Processes 8(7):846, 2020.",
+    "useCases": [
+      "Seizure prediction",
+      "Epilepsy monitoring",
+      "Clinical EEG analysis"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "physionet-cap-sleep",
+    "title": "CAP Sleep Database",
+    "category": "Sleep",
+    "description": "108 polysomnographic recordings covering several sleep pathologies and healthy controls, with sleep-stage and cyclic alternating pattern annotations.",
+    "modalities": [
+      "EEG",
+      "PSG"
+    ],
+    "population": {
+      "count": 108,
+      "unit": "recordings"
+    },
+    "acquisition": {
+      "channels": "≥3 EEG + variable PSG",
+      "samplingRate": "100 / 256 / 512 Hz",
+      "electrode": "10-20"
+    },
+    "distribution": {
+      "format": "EDF",
+      "size": "40.1 GB",
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "ODC-By v1.0",
+      "spdx": "ODC-By-1.0",
+      "url": "https://opendatacommons.org/licenses/by/1-0/"
+    },
+    "source": {
+      "url": "https://physionet.org/content/capslpdb/1.0.0/",
+      "version": "1.0.0",
+      "doi": null
+    },
+    "citation": "Terzano, M.G. et al. Atlas, rules, and recording techniques for the scoring of cyclic alternating pattern (CAP) in human sleep. Sleep Med 2(6):537–553, 2001.",
+    "useCases": [
+      "Sleep microstructure analysis",
+      "CAP detection",
+      "Sleep disorder classification"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "openneuro-ds004504",
+    "title": "Alzheimer's & Dementia EEG",
+    "category": "Clinical",
+    "description": "Resting-state EEG from 88 subjects: Alzheimer's disease, frontotemporal dementia, and healthy controls. Raw and preprocessed BIDS data.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 88,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "19",
+      "samplingRate": "500 Hz",
+      "electrode": "10-20"
+    },
+    "distribution": {
+      "format": "BIDS",
+      "size": "~5.4 GB",
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC0",
+      "spdx": "CC0-1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "source": {
+      "url": "https://openneuro.org/datasets/ds004504",
+      "version": null,
+      "doi": null
+    },
+    "citation": "Miltiadous, A. et al. A Dataset of Scalp EEG Recordings of Alzheimer's Disease, Frontotemporal Dementia and Healthy Subjects. Data 8(6):95, 2023.",
+    "useCases": [
+      "Dementia classification",
+      "Biomarker discovery",
+      "Neurodegeneration research"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "openneuro-ds004148",
+    "title": "Resting & Cognitive State EEG",
+    "category": "Cognitive",
+    "description": "High-density EEG from 60 subjects across repeated sessions of rest and cognitive tasks, designed for test–retest reliability.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 60,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "64",
+      "samplingRate": "500 Hz",
+      "electrode": "10-10"
+    },
+    "distribution": {
+      "format": "BIDS",
+      "size": "~93 GB",
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC0",
+      "spdx": "CC0-1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "source": {
+      "url": "https://openneuro.org/datasets/ds004148",
+      "version": null,
+      "doi": null
+    },
+    "citation": "Wang, C. et al. A test-retest resting, and cognitive state EEG dataset. Sci Data 9, 566, 2022.",
+    "useCases": [
+      "Resting-state analysis",
+      "Cognitive load classification",
+      "Test-retest reliability"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "openneuro-ds003004",
+    "title": "Imagined Emotion EEG",
+    "category": "Emotion",
+    "description": "High-density EEG from 34 subjects during guided imagery covering 15 target emotions.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 34,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "134–235",
+      "samplingRate": "256 Hz",
+      "electrode": "HydroCel 256"
+    },
+    "distribution": {
+      "format": "BIDS",
+      "size": "~36 GB",
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC0",
+      "spdx": "CC0-1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "source": {
+      "url": "https://openneuro.org/datasets/ds003004",
+      "version": null,
+      "doi": null
+    },
+    "citation": "Onton, J. & Makeig, S. An EEG dataset of imagined emotions using guided imagery. OpenNeuro ds003004.",
+    "useCases": [
+      "Emotion recognition",
+      "Affective computing",
+      "High-density EEG analysis"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "openneuro-ds003490",
+    "title": "Parkinson's Auditory Oddball EEG",
+    "category": "Clinical",
+    "description": "64-channel EEG from 25 Parkinson's patients and 25 matched controls during an auditory oddball task and rest, including ON/OFF medication sessions.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 50,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "64",
+      "samplingRate": "512 Hz",
+      "electrode": "10-10"
+    },
+    "distribution": {
+      "format": "BIDS",
+      "size": "~5.9 GB",
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC0",
+      "spdx": "CC0-1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "source": {
+      "url": "https://openneuro.org/datasets/ds003490",
+      "version": null,
+      "doi": null
+    },
+    "citation": "Cavanagh, J.F. EEG: Parkinson's disease auditory oddball and resting state. OpenNeuro ds003490, 2021.",
+    "useCases": [
+      "Parkinson's disease biomarkers",
+      "Auditory P300 analysis",
+      "Neurodegeneration research"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "openneuro-ds004752",
+    "title": "Epilepsy Working Memory iEEG + Scalp EEG",
+    "category": "Clinical",
+    "description": "Simultaneous intracranial and scalp EEG from 15 epilepsy patients performing a verbal working-memory task.",
+    "modalities": [
+      "Scalp EEG",
+      "iEEG"
+    ],
+    "population": {
+      "count": 15,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "8–80",
+      "samplingRate": "200–4096 Hz",
+      "electrode": "10-20 + iEEG"
+    },
+    "distribution": {
+      "format": "BIDS",
+      "size": "~10.2 GB",
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC0",
+      "spdx": "CC0-1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "source": {
+      "url": "https://openneuro.org/datasets/ds004752",
+      "version": null,
+      "doi": null
+    },
+    "citation": "Dimakopoulos, G. et al. Simultaneous iEEG-scalp EEG during a verbal working-memory task. OpenNeuro ds004752.",
+    "useCases": [
+      "Working memory research",
+      "Intracranial EEG analysis",
+      "Source localization"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "physionet-mamem-ssvep",
+    "title": "MAMEM SSVEP Database",
+    "category": "BCI",
+    "description": "256-channel and Emotiv EEG from 11 subjects during flickering-light SSVEP experiments across three protocols. A standard open corpus for visual-evoked BCI.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 11,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "256 / 14",
+      "samplingRate": "250 / 128 Hz",
+      "electrode": "10-20 / Emotiv"
+    },
+    "distribution": {
+      "format": "WFDB",
+      "size": "5.1 GB",
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "ODC-By v1.0",
+      "spdx": "ODC-By-1.0",
+      "url": "https://opendatacommons.org/licenses/by/1-0/"
+    },
+    "source": {
+      "url": "https://physionet.org/content/mssvepdb/1.0.0/",
+      "version": "1.0.0",
+      "doi": null
+    },
+    "citation": "Oikonomou, V.P. et al. Comparative evaluation of state-of-the-art algorithms for SSVEP-based BCIs. arXiv:1602.00904, 2016.",
+    "useCases": [
+      "SSVEP BCI",
+      "Visual evoked potentials",
+      "Consumer-headset comparison"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "bci-competition-iv-2a",
+    "title": "BCI Competition IV Dataset 2a (Graz)",
+    "category": "Motor imagery",
+    "description": "Cue-based four-class motor imagery (left hand, right hand, feet, tongue) from 9 subjects. The most cited public MI benchmark for decoder work.",
+    "modalities": [
+      "EEG",
+      "EOG"
+    ],
+    "population": {
+      "count": 9,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "22 EEG + 3 EOG",
+      "samplingRate": "250 Hz",
+      "electrode": "10-20"
+    },
+    "distribution": {
+      "format": "GDF",
+      "size": "420 MB",
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC BY-ND 4.0",
+      "spdx": "CC-BY-ND-4.0",
+      "url": "https://creativecommons.org/licenses/by-nd/4.0/"
+    },
+    "source": {
+      "url": "https://www.bbci.de/competition/iv/",
+      "version": null,
+      "doi": null
+    },
+    "citation": "Tangermann, M. et al. Review of the BCI Competition IV. Front. Neurosci. 6:55, 2012.",
+    "useCases": [
+      "Four-class motor imagery",
+      "CSP / FBCSP baselines",
+      "Session-to-session transfer"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "wbcic-shu-mi-2025",
+    "title": "WBCIC-SHU Motor Imagery",
+    "category": "Motor imagery",
+    "description": "Multi-day motor-imagery EEG from 62 subjects across three sessions, with two- and three-class grasping and foot-hooking tasks. A recent large MI corpus for robust BCI training.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 62,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "59",
+      "samplingRate": "1000 Hz",
+      "electrode": "10-20"
+    },
+    "distribution": {
+      "format": "EEGLAB",
+      "size": null,
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC BY 4.0",
+      "spdx": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "source": {
+      "url": "https://doi.org/10.25452/figshare.plus.22671172.v5",
+      "version": "5",
+      "doi": "10.25452/figshare.plus.22671172.v5"
+    },
+    "citation": "Yang, B. et al. A multi-day and high-quality EEG dataset for motor imagery brain-computer interface. Sci Data 12, 488, 2025.",
+    "useCases": [
+      "Motor imagery classification",
+      "Cross-session BCI",
+      "Deep-learning MI models"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "physionet-hmc-sleep",
+    "title": "Haaglanden Sleep Staging",
+    "category": "Sleep",
+    "description": "151 whole-night clinical PSG recordings from a heterogeneous sleep-clinic population, with technician-scored AASM hypnograms. Built to test sleep-staging algorithms outside healthy-volunteer labs.",
+    "modalities": [
+      "EEG",
+      "EOG",
+      "EMG",
+      "ECG",
+      "PSG"
+    ],
+    "population": {
+      "count": 151,
+      "unit": "recordings"
+    },
+    "acquisition": {
+      "channels": "4 EEG (+ EOG, EMG, ECG)",
+      "samplingRate": "256 Hz",
+      "electrode": "10-20"
+    },
+    "distribution": {
+      "format": "EDF",
+      "size": "15.7 GB",
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC BY 4.0",
+      "spdx": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "source": {
+      "url": "https://physionet.org/content/hmc-sleep-staging/1.1/",
+      "version": "1.1",
+      "doi": null
+    },
+    "citation": "Alvarez-Estevez, D. & Rijsman, R. Haaglanden Medisch Centrum sleep staging database (version 1.1). PhysioNet, 2022.",
+    "useCases": [
+      "Automated sleep staging",
+      "Clinical PSG generalization",
+      "Sleep disorder research"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "zenodo-neonatal-seizure",
+    "title": "Helsinki Neonatal Seizure EEG",
+    "category": "Clinical",
+    "description": "Multi-channel EEG from 79 term neonates in NICU, independently annotated for seizures by three experts. The main public reference set for neonatal seizure detection.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 79,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "19",
+      "samplingRate": "256 Hz",
+      "electrode": "10-20"
+    },
+    "distribution": {
+      "format": "EDF",
+      "size": null,
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC BY 4.0",
+      "spdx": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "source": {
+      "url": "https://zenodo.org/records/2547147",
+      "version": null,
+      "doi": null
+    },
+    "citation": "Stevenson, N.J., Tapani, K., Lauronen, L. & Vanhatalo, S. A dataset of neonatal EEG recordings with seizure annotations. Sci Data 6, 190039, 2019.",
+    "useCases": [
+      "Neonatal seizure detection",
+      "Inter-observer agreement",
+      "NICU EEG analysis"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "erp-core",
+    "title": "ERP CORE",
+    "category": "Cognitive",
+    "description": "Optimized paradigms and example EEG from 40 adults covering seven canonical ERP components: N170, MMN, N2pc, N400, P3, LRP, and ERN — with processing pipelines.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 40,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "33",
+      "samplingRate": "1024 Hz",
+      "electrode": "10-20"
+    },
+    "distribution": {
+      "format": "BDF / EEGLAB",
+      "size": null,
+      "access": "Direct download",
+      "accessNote": "The OSF project metadata lists CC BY 4.0, while the project wiki and distributed license specify CC BY-SA 4.0; this catalog records the more restrictive shipped license."
+    },
+    "license": {
+      "name": "CC BY-SA 4.0",
+      "spdx": "CC-BY-SA-4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "source": {
+      "url": "https://osf.io/thsqg/",
+      "version": null,
+      "doi": null
+    },
+    "citation": "Kappenman, E.S. et al. ERP CORE: An open resource for human event-related potential research. NeuroImage 225:117465, 2021.",
+    "useCases": [
+      "ERP analysis",
+      "P300 / N400 benchmarks",
+      "Method comparison"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "openneuro-ds003825",
+    "title": "THINGS-EEG",
+    "category": "Cognitive",
+    "description": "Rapid visual presentation EEG from 50 subjects viewing 22,248 images across 1,854 object concepts in the THINGS stimulus set. Built for neural decoding of object recognition.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 50,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "63",
+      "samplingRate": "1000 Hz",
+      "electrode": "10-20"
+    },
+    "distribution": {
+      "format": "BIDS",
+      "size": "55.5 GB",
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC0",
+      "spdx": "CC0-1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "source": {
+      "url": "https://openneuro.org/datasets/ds003825",
+      "version": null,
+      "doi": null
+    },
+    "citation": "Grootswagers, T. et al. Human EEG recordings for 22,248 images from the THINGS database. OpenNeuro ds003825, 2021.",
+    "useCases": [
+      "Visual decoding",
+      "Object recognition",
+      "RSVP / multivariate EEG"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "things-eeg2",
+    "title": "THINGS-EEG2",
+    "category": "Cognitive",
+    "description": "High-temporal-resolution EEG from 10 subjects viewing 16,740 THINGS images with many repetitions on a held-out test set. A core open set for image-to-EEG decoding.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 10,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "63",
+      "samplingRate": "1000 Hz",
+      "electrode": "10-20"
+    },
+    "distribution": {
+      "format": "EEGLAB / NPY",
+      "size": null,
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC BY 4.0",
+      "spdx": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "source": {
+      "url": "https://osf.io/3jk45/",
+      "version": null,
+      "doi": null
+    },
+    "citation": "Gifford, A.T., Dwivedi, K., Roig, G. & Cichy, R.M. A large and rich EEG dataset for human object recognition. NeuroImage 264:119754, 2022.",
+    "useCases": [
+      "Image reconstruction from EEG",
+      "Visual decoding",
+      "Representational similarity"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "openneuro-ds004395",
+    "title": "PEERS Memory EEG",
+    "category": "Cognitive",
+    "description": "Penn Electrophysiology of Encoding and Retrieval Study: 364 participants, roughly 6,480 memory sessions, and heterogeneous high-density EEG systems.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 364,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "129–272",
+      "samplingRate": "250–2048 Hz",
+      "electrode": "Geodesic / BioSemi"
+    },
+    "distribution": {
+      "format": "BIDS",
+      "size": "~8.7–9.6 TB",
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC0",
+      "spdx": "CC0-1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "source": {
+      "url": "https://openneuro.org/datasets/ds004395",
+      "version": null,
+      "doi": null
+    },
+    "citation": "Kahana, M.J. et al. The Penn Electrophysiology of Encoding and Retrieval Study. OpenNeuro ds004395, 2023.",
+    "useCases": [
+      "Memory encoding and retrieval",
+      "Subsequent-memory effects",
+      "High-density EEG"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "stew-workload",
+    "title": "STEW Workload EEG",
+    "category": "Cognitive",
+    "description": "Raw EEG from 48 subjects at rest and during the SIMKAP multitasking test, with self-rated mental workload. Recorded on a 14-channel Emotiv EPOC.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 48,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "14",
+      "samplingRate": "128 Hz",
+      "electrode": "Emotiv EPOC"
+    },
+    "distribution": {
+      "format": "TXT",
+      "size": null,
+      "access": "Free account required",
+      "accessNote": "IEEE DataPort requires sign-in; the publisher does not state a Creative Commons version on the public landing page."
+    },
+    "license": {
+      "name": "CC BY",
+      "spdx": null,
+      "url": null
+    },
+    "source": {
+      "url": "https://ieee-dataport.org/open-access/stew-simultaneous-task-eeg-workload-dataset",
+      "version": null,
+      "doi": "10.21227/44r8-ya50"
+    },
+    "citation": "Lim, W.L., Sourina, O. & Wang, L. STEW: Simultaneous Task EEG Workload Dataset. IEEE Dataport, 2018.",
+    "useCases": [
+      "Cognitive workload detection",
+      "Consumer-headset BCI",
+      "Multitasking assessment"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "gigadb-openbmi",
+    "title": "OpenBMI EEG Dataset",
+    "category": "BCI",
+    "description": "A two-session dataset from the same 54 participants across motor imagery, P300 speller, and SSVEP paradigms, with EEG and EMG for cross-paradigm and transfer-learning research.",
+    "modalities": [
+      "EEG",
+      "EMG"
+    ],
+    "population": {
+      "count": 54,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "62 EEG + 4 EMG",
+      "samplingRate": "1000 Hz",
+      "electrode": "10-20"
+    },
+    "distribution": {
+      "format": "MAT",
+      "size": null,
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC0 1.0",
+      "spdx": "CC0-1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "source": {
+      "url": "https://doi.org/10.5524/100542",
+      "version": null,
+      "doi": "10.5524/100542"
+    },
+    "citation": "Lee, M. et al. EEG dataset and OpenBMI toolbox for three BCI paradigms. GigaScience 8(5):giz002, 2019.",
+    "useCases": [
+      "Cross-paradigm BCI",
+      "Cross-session transfer",
+      "Motor imagery / P300 / SSVEP"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "nemar-m3cv",
+    "title": "M3CV Multi-Task EEG",
+    "category": "BCI",
+    "description": "Two-day recordings from 95 adults spanning rest, motor execution, P300, SSVEP, and auditory, visual, and somatosensory evoked responses in one cohort.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 95,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "64",
+      "samplingRate": "250 Hz",
+      "electrode": "10-10"
+    },
+    "distribution": {
+      "format": "BIDS",
+      "size": "21.6 GB",
+      "access": "Direct download",
+      "accessNote": "This NEMAR release reconstructs pseudo-continuous BIDS EEG from distributed pre-epoched, preprocessed 250 Hz files."
+    },
+    "license": {
+      "name": "CC BY 4.0",
+      "spdx": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "source": {
+      "url": "https://nemar.org/dataset/nm000166",
+      "version": "1.0.0",
+      "doi": "10.82901/nemar.nm000166"
+    },
+    "citation": "Huang, G. et al. M3CV: A multi-subject, multi-session, and multi-task database for EEG-based biometrics challenge. NeuroImage 264:119666, 2022.",
+    "useCases": [
+      "Multi-task representation learning",
+      "EEG biometrics",
+      "Cross-session generalization"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "synapse-eye-bci",
+    "title": "Eye-BCI Multimodal Dataset",
+    "category": "Multimodal",
+    "description": "Synchronized EEG, eye tracking, and high-speed video from 31 participants performing motor imagery, motor execution, P300, and SSVEP tasks across 63 sessions.",
+    "modalities": [
+      "EEG",
+      "Eye tracking",
+      "Video"
+    ],
+    "population": {
+      "count": 31,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "62 EEG + EOG + 2 EMG",
+      "samplingRate": "1000 Hz",
+      "electrode": "10-10"
+    },
+    "distribution": {
+      "format": "CSV",
+      "size": null,
+      "access": "Free account required",
+      "accessNote": "Synapse may require a free account before files can be downloaded."
+    },
+    "license": {
+      "name": "CC0 1.0",
+      "spdx": "CC0-1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "source": {
+      "url": "https://www.synapse.org/Synapse:syn64005218",
+      "version": null,
+      "doi": null
+    },
+    "citation": "Guttmann-Flury, E., Sheng, X. & Zhu, X. Dataset combining EEG, eye-tracking, and high-speed video for ocular activity analysis across BCI paradigms. Scientific Data 12, 587, 2025.",
+    "useCases": [
+      "Ocular artifact modeling",
+      "Multimodal BCI",
+      "Cross-paradigm transfer"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "openneuro-ds003626",
+    "title": "Thinking Out Loud: Inner Speech EEG",
+    "category": "Speech",
+    "description": "Inner speech, overt speech, and visualized command trials from 10 participants over 30 sessions, with dense EEG and EOG/EMG channels.",
+    "modalities": [
+      "EEG",
+      "EOG",
+      "EMG"
+    ],
+    "population": {
+      "count": 10,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "128 EEG + 8 EOG/EMG",
+      "samplingRate": "1024 Hz",
+      "electrode": "10-5"
+    },
+    "distribution": {
+      "format": "BIDS / BDF",
+      "size": null,
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC0",
+      "spdx": "CC0-1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "source": {
+      "url": "https://openneuro.org/datasets/ds003626",
+      "version": null,
+      "doi": null
+    },
+    "citation": "Nieto, N. et al. Thinking out loud, an open-access EEG-based BCI dataset for inner speech recognition. Scientific Data 9, 52, 2022.",
+    "useCases": [
+      "Inner-speech decoding",
+      "Silent communication BCI",
+      "Speech imagery"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "nemar-burst-cvep",
+    "title": "Burst c-VEP BCI",
+    "category": "BCI",
+    "description": "A four-class visual BCI dataset comparing conventional m-sequence code-modulated VEP with burst c-VEP stimulation.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 12,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "32",
+      "samplingRate": "500 Hz",
+      "electrode": "10-20"
+    },
+    "distribution": {
+      "format": "BIDS",
+      "size": "~160 MB",
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC BY 4.0",
+      "spdx": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "source": {
+      "url": "https://nemar.org/dataset/nm000163",
+      "version": null,
+      "doi": "10.82901/nemar.nm000163"
+    },
+    "citation": "Castillos, K.C. et al. Burst c-VEP based BCI: Optimizing stimulus design for enhanced classification with minimal calibration data. NeuroImage 284:120446, 2023.",
+    "useCases": [
+      "Code-modulated VEP",
+      "Low-calibration BCI",
+      "Visual spellers"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "tu-berlin-hybrid-eeg-nirs",
+    "title": "Hybrid EEG–fNIRS BCI",
+    "category": "Multimodal",
+    "description": "Simultaneous EEG and fNIRS from 29 participants during motor imagery and mental arithmetic, designed for single-trial hybrid BCI classification.",
+    "modalities": [
+      "EEG",
+      "fNIRS"
+    ],
+    "population": {
+      "count": 29,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "30 EEG + 36 fNIRS",
+      "samplingRate": "200 Hz EEG / 10 Hz fNIRS",
+      "electrode": "10-5 EEG + prefrontal/motor fNIRS"
+    },
+    "distribution": {
+      "format": "MAT",
+      "size": null,
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "GPL-3.0",
+      "spdx": "GPL-3.0-only",
+      "url": "https://www.gnu.org/licenses/gpl-3.0.html"
+    },
+    "source": {
+      "url": "https://doc.ml.tu-berlin.de/hBCI/",
+      "version": null,
+      "doi": null
+    },
+    "citation": "Shin, J. et al. Open Access Dataset for EEG+NIRS Single-Trial Classification. IEEE TNSRE 25(10):1735–1745, 2017.",
+    "useCases": [
+      "Hybrid BCI",
+      "Multimodal fusion",
+      "Motor imagery / mental arithmetic"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "nemar-faced",
+    "title": "FACED Affective EEG",
+    "category": "Emotion",
+    "description": "A large affective-computing dataset from 123 participants viewing 28 emotion-eliciting videos across nine emotion categories.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 123,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "32",
+      "samplingRate": "1000 Hz raw / 250 Hz processed",
+      "electrode": "10-20"
+    },
+    "distribution": {
+      "format": "BDF / MAT / BIDS",
+      "size": "31.4 GB",
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC BY 4.0",
+      "spdx": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "source": {
+      "url": "https://nemar.org/dataset/nm000112",
+      "version": "1.1.4",
+      "doi": "10.82901/nemar.nm000112"
+    },
+    "citation": "Chen, J. et al. A large finer-grained affective computing EEG dataset. Scientific Data 10, 740, 2023.",
+    "useCases": [
+      "Emotion recognition",
+      "Passive BCI",
+      "Cross-subject affect decoding"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "gin-high-gamma",
+    "title": "High-Gamma Motor Execution",
+    "category": "Motor execution",
+    "description": "High-density EEG from 14 participants performing left-hand, right-hand, feet, and rest trials; a standard deep-learning benchmark for movement decoding.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 14,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "128",
+      "samplingRate": "500 Hz",
+      "electrode": "10-5"
+    },
+    "distribution": {
+      "format": "EDF",
+      "size": null,
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC BY 4.0",
+      "spdx": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "source": {
+      "url": "https://web.gin.g-node.org/robintibor/high-gamma-dataset/",
+      "version": null,
+      "doi": null
+    },
+    "citation": "Schirrmeister, R.T. et al. Deep learning with convolutional neural networks for EEG decoding and visualization. Human Brain Mapping 38:5391–5420, 2017.",
+    "useCases": [
+      "Motor execution decoding",
+      "Deep-learning benchmarks",
+      "High-gamma analysis"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "openneuro-hbn-eeg",
+    "title": "Healthy Brain Network EEG",
+    "category": "Clinical",
+    "description": "The first HBN-EEG BIDS release: transdiagnostic pediatric EEG with rest and six cognitive tasks, linked by participant identifiers to the broader Healthy Brain Network.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 136,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "129",
+      "samplingRate": "500 Hz",
+      "electrode": "HydroCel 128"
+    },
+    "distribution": {
+      "format": "BIDS",
+      "size": null,
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC BY-SA 4.0",
+      "spdx": "CC-BY-SA-4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "source": {
+      "url": "https://openneuro.org/datasets/ds005505",
+      "version": null,
+      "doi": null
+    },
+    "citation": "Shirazi, S.Y. et al. HBN-EEG: The FAIR implementation of the Healthy Brain Network electrophysiology data. OpenNeuro ds005505.",
+    "useCases": [
+      "Developmental neuroscience",
+      "Pediatric mental health",
+      "Large-scale EEG modeling"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "dandi-ajile12",
+    "title": "AJILE12 Naturalistic iEEG + Pose",
+    "category": "Multimodal",
+    "description": "Long-term intracranial recordings and synchronized upper-body pose from 12 epilepsy-monitoring participants moving naturally during 55 inpatient days.",
+    "modalities": [
+      "ECoG",
+      "Video pose"
+    ],
+    "population": {
+      "count": 12,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "≥64 ECoG",
+      "samplingRate": "500 Hz",
+      "electrode": "Participant-specific ECoG"
+    },
+    "distribution": {
+      "format": "NWB",
+      "size": "845.9 GB",
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC BY 4.0",
+      "spdx": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "source": {
+      "url": "https://dandiarchive.org/dandiset/000055",
+      "version": "0.261123.1703",
+      "doi": "10.48324/dandi.000055/0.261123.1703"
+    },
+    "citation": "Peterson, S.M. et al. AJILE12: Long-term naturalistic human intracranial neural recordings and pose. Scientific Data 9, 184, 2022.",
+    "useCases": [
+      "Naturalistic movement decoding",
+      "Intracranial BCI",
+      "Neural-to-pose modeling"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "lemon-eeg",
+    "title": "LEMON Mind–Brain–Body",
+    "category": "Cognitive",
+    "description": "A healthy-aging reference cohort with resting EEG, multimodal MRI, cognition, emotion, and peripheral physiology from young and older adults.",
+    "modalities": [
+      "EEG",
+      "MRI",
+      "Behavior",
+      "Physiology"
+    ],
+    "population": {
+      "count": 216,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "62",
+      "samplingRate": "2500 Hz raw / 250 Hz processed",
+      "electrode": "10-10"
+    },
+    "distribution": {
+      "format": "BrainVision / EEGLAB",
+      "size": null,
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC BY 4.0",
+      "spdx": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "source": {
+      "url": "https://ftp2.gwdg.de/pub/misc/MPI-Leipzig_Mind-Brain-Body-LEMON/",
+      "version": null,
+      "doi": null
+    },
+    "citation": "Babayan, A. et al. A mind-brain-body dataset of MRI, EEG, cognition, emotion, and peripheral physiology in young and old adults. Scientific Data 6:180308, 2019.",
+    "useCases": [
+      "Healthy aging",
+      "Resting-state EEG",
+      "Multimodal brain modeling"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "dreem-open-datasets",
+    "title": "Dreem Open Sleep Datasets",
+    "category": "Sleep",
+    "description": "Eighty overnight PSG recordings from healthy adults and people with obstructive sleep apnea, each independently staged by five sleep technologists.",
+    "modalities": [
+      "EEG",
+      "EOG",
+      "EMG",
+      "Respiration"
+    ],
+    "population": {
+      "count": 80,
+      "unit": "nights"
+    },
+    "acquisition": {
+      "channels": "5–12 EEG + PSG",
+      "samplingRate": "250 Hz",
+      "electrode": "PSG montage"
+    },
+    "distribution": {
+      "format": "HDF5",
+      "size": null,
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "MIT",
+      "spdx": "MIT",
+      "url": "https://opensource.org/license/mit"
+    },
+    "source": {
+      "url": "https://github.com/Dreem-Organization/dreem-learning-open",
+      "version": null,
+      "doi": null
+    },
+    "citation": "Guillot, A. et al. Dreem Open Datasets: Multi-Scored Sleep Datasets to Compare Human and Automated Sleep Staging. IEEE TNSRE 28:1956–1965, 2020.",
+    "useCases": [
+      "Sleep staging",
+      "Inter-rater variability",
+      "Sleep apnea research"
+    ],
+    "verifiedOn": "2026-11-29"
+  }
+]

@@ -1,0 +1,177 @@
+[
+  {
+    "id": "physionet-cap-sleep",
+    "title": "CAP Sleep Database",
+    "category": "Sleep",
+    "description": "108 polysomnographic recordings covering several sleep pathologies and healthy controls, with sleep-stage and cyclic alternating pattern annotations.",
+    "modalities": [
+      "EEG",
+      "PSG"
+    ],
+    "population": {
+      "count": 108,
+      "unit": "recordings"
+    },
+    "acquisition": {
+      "channels": "≥3 EEG + variable PSG",
+      "samplingRate": "100 / 256 / 512 Hz",
+      "electrode": "10-20"
+    },
+    "distribution": {
+      "format": "EDF",
+      "size": "40.1 GB",
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "ODC-By v1.0",
+      "spdx": "ODC-By-1.0",
+      "url": "https://opendatacommons.org/licenses/by/1-0/"
+    },
+    "source": {
+      "url": "https://physionet.org/content/capslpdb/1.0.0/",
+      "version": "1.0.0",
+      "doi": null
+    },
+    "citation": "Terzano, M.G. et al. Atlas, rules, and recording techniques for the scoring of cyclic alternating pattern (CAP) in human sleep. Sleep Med 2(6):537–553, 2001.",
+    "useCases": [
+      "Sleep microstructure analysis",
+      "CAP detection",
+      "Sleep disorder classification"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "dreem-open-datasets",
+    "title": "Dreem Open Sleep Datasets",
+    "category": "Sleep",
+    "description": "Eighty overnight PSG recordings from healthy adults and people with obstructive sleep apnea, each independently staged by five sleep technologists.",
+    "modalities": [
+      "EEG",
+      "EOG",
+      "EMG",
+      "Respiration"
+    ],
+    "population": {
+      "count": 80,
+      "unit": "nights"
+    },
+    "acquisition": {
+      "channels": "5–12 EEG + PSG",
+      "samplingRate": "250 Hz",
+      "electrode": "PSG montage"
+    },
+    "distribution": {
+      "format": "HDF5",
+      "size": null,
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "MIT",
+      "spdx": "MIT",
+      "url": "https://opensource.org/license/mit"
+    },
+    "source": {
+      "url": "https://github.com/Dreem-Organization/dreem-learning-open",
+      "version": null,
+      "doi": null
+    },
+    "citation": "Guillot, A. et al. Dreem Open Datasets: Multi-Scored Sleep Datasets to Compare Human and Automated Sleep Staging. IEEE TNSRE 28:1956–1965, 2020.",
+    "useCases": [
+      "Sleep staging",
+      "Inter-rater variability",
+      "Sleep apnea research"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "physionet-hmc-sleep",
+    "title": "Haaglanden Sleep Staging",
+    "category": "Sleep",
+    "description": "151 whole-night clinical PSG recordings from a heterogeneous sleep-clinic population, with technician-scored AASM hypnograms. Built to test sleep-staging algorithms outside healthy-volunteer labs.",
+    "modalities": [
+      "EEG",
+      "EOG",
+      "EMG",
+      "ECG",
+      "PSG"
+    ],
+    "population": {
+      "count": 151,
+      "unit": "recordings"
+    },
+    "acquisition": {
+      "channels": "4 EEG (+ EOG, EMG, ECG)",
+      "samplingRate": "256 Hz",
+      "electrode": "10-20"
+    },
+    "distribution": {
+      "format": "EDF",
+      "size": "15.7 GB",
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC BY 4.0",
+      "spdx": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "source": {
+      "url": "https://physionet.org/content/hmc-sleep-staging/1.1/",
+      "version": "1.1",
+      "doi": null
+    },
+    "citation": "Alvarez-Estevez, D. & Rijsman, R. Haaglanden Medisch Centrum sleep staging database (version 1.1). PhysioNet, 2022.",
+    "useCases": [
+      "Automated sleep staging",
+      "Clinical PSG generalization",
+      "Sleep disorder research"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "physionet-sleep-edf",
+    "title": "Sleep-EDF Database Expanded",
+    "category": "Sleep",
+    "description": "197 whole-night polysomnographic recordings from 78 healthy subjects, with expert-scored hypnograms. The standard open benchmark for automated sleep staging.",
+    "modalities": [
+      "EEG",
+      "EOG",
+      "EMG",
+      "PSG"
+    ],
+    "population": {
+      "count": 78,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "2 EEG (+ EOG, EMG)",
+      "samplingRate": "100 Hz",
+      "electrode": "Fpz-Cz / Pz-Oz"
+    },
+    "distribution": {
+      "format": "EDF",
+      "size": "~8.1 GB",
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "ODC-By v1.0",
+      "spdx": "ODC-By-1.0",
+      "url": "https://opendatacommons.org/licenses/by/1-0/"
+    },
+    "source": {
+      "url": "https://physionet.org/content/sleep-edfx/1.0.0/",
+      "version": "1.0.0",
+      "doi": null
+    },
+    "citation": "Kemp, B. et al. Analysis of a sleep-dependent neuronal feedback loop. IEEE-BME 47(9):1185–1194, 2000.",
+    "useCases": [
+      "Automated sleep staging",
+      "Sleep disorder research",
+      "Polysomnography analysis"
+    ],
+    "verifiedOn": "2026-11-29"
+  }
+]

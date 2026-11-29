@@ -1,0 +1,45 @@
+[
+  {
+    "id": "openneuro-ds003626",
+    "title": "Thinking Out Loud: Inner Speech EEG",
+    "category": "Speech",
+    "description": "Inner speech, overt speech, and visualized command trials from 10 participants over 30 sessions, with dense EEG and EOG/EMG channels.",
+    "modalities": [
+      "EEG",
+      "EOG",
+      "EMG"
+    ],
+    "population": {
+      "count": 10,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "128 EEG + 8 EOG/EMG",
+      "samplingRate": "1024 Hz",
+      "electrode": "10-5"
+    },
+    "distribution": {
+      "format": "BIDS / BDF",
+      "size": null,
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC0",
+      "spdx": "CC0-1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "source": {
+      "url": "https://openneuro.org/datasets/ds003626",
+      "version": null,
+      "doi": null
+    },
+    "citation": "Nieto, N. et al. Thinking out loud, an open-access EEG-based BCI dataset for inner speech recognition. Scientific Data 9, 52, 2022.",
+    "useCases": [
+      "Inner-speech decoding",
+      "Silent communication BCI",
+      "Speech imagery"
+    ],
+    "verifiedOn": "2026-11-29"
+  }
+]

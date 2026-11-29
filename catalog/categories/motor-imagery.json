@@ -1,0 +1,126 @@
+[
+  {
+    "id": "bci-competition-iv-2a",
+    "title": "BCI Competition IV Dataset 2a (Graz)",
+    "category": "Motor imagery",
+    "description": "Cue-based four-class motor imagery (left hand, right hand, feet, tongue) from 9 subjects. The most cited public MI benchmark for decoder work.",
+    "modalities": [
+      "EEG",
+      "EOG"
+    ],
+    "population": {
+      "count": 9,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "22 EEG + 3 EOG",
+      "samplingRate": "250 Hz",
+      "electrode": "10-20"
+    },
+    "distribution": {
+      "format": "GDF",
+      "size": "420 MB",
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC BY-ND 4.0",
+      "spdx": "CC-BY-ND-4.0",
+      "url": "https://creativecommons.org/licenses/by-nd/4.0/"
+    },
+    "source": {
+      "url": "https://www.bbci.de/competition/iv/",
+      "version": null,
+      "doi": null
+    },
+    "citation": "Tangermann, M. et al. Review of the BCI Competition IV. Front. Neurosci. 6:55, 2012.",
+    "useCases": [
+      "Four-class motor imagery",
+      "CSP / FBCSP baselines",
+      "Session-to-session transfer"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "physionet-eegmmidb",
+    "title": "EEG Motor Movement / Imagery",
+    "category": "Motor imagery",
+    "description": "Over 1,500 EEG recordings from 109 volunteers performing motor movement and motor imagery with BCI2000. A core public benchmark for decoding intended movement.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 109,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "64",
+      "samplingRate": "160 Hz",
+      "electrode": "10-10"
+    },
+    "distribution": {
+      "format": "EDF+",
+      "size": "~3.4 GB",
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "ODC-By v1.0",
+      "spdx": "ODC-By-1.0",
+      "url": "https://opendatacommons.org/licenses/by/1-0/"
+    },
+    "source": {
+      "url": "https://physionet.org/content/eegmmidb/1.0.0/",
+      "version": "1.0.0",
+      "doi": null
+    },
+    "citation": "Schalk, G. et al. BCI2000: A General-Purpose Brain-Computer Interface (BCI) System. IEEE Trans Biomed Eng 51(6):1034–1043, 2004.",
+    "useCases": [
+      "Motor imagery classification",
+      "BCI development",
+      "Neural decoding"
+    ],
+    "verifiedOn": "2026-11-29"
+  },
+  {
+    "id": "wbcic-shu-mi-2025",
+    "title": "WBCIC-SHU Motor Imagery",
+    "category": "Motor imagery",
+    "description": "Multi-day motor-imagery EEG from 62 subjects across three sessions, with two- and three-class grasping and foot-hooking tasks. A recent large MI corpus for robust BCI training.",
+    "modalities": [
+      "EEG"
+    ],
+    "population": {
+      "count": 62,
+      "unit": "participants"
+    },
+    "acquisition": {
+      "channels": "59",
+      "samplingRate": "1000 Hz",
+      "electrode": "10-20"
+    },
+    "distribution": {
+      "format": "EEGLAB",
+      "size": null,
+      "access": "Direct download",
+      "accessNote": null
+    },
+    "license": {
+      "name": "CC BY 4.0",
+      "spdx": "CC-BY-4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "source": {
+      "url": "https://doi.org/10.25452/figshare.plus.22671172.v5",
+      "version": "5",
+      "doi": "10.25452/figshare.plus.22671172.v5"
+    },
+    "citation": "Yang, B. et al. A multi-day and high-quality EEG dataset for motor imagery brain-computer interface. Sci Data 12, 488, 2025.",
+    "useCases": [
+      "Motor imagery classification",
+      "Cross-session BCI",
+      "Deep-learning MI models"
+    ],
+    "verifiedOn": "2026-11-29"
+  }
+]
