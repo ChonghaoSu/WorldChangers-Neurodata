@@ -13,6 +13,7 @@ authors:
   - name: WorldChangers
 repository-code: https://github.com/ChonghaoSu/WorldChangers-Neurodata
 url: https://www.worldchangers.network/neurodata
+doi: 10.5281/zenodo.24737202
 license: CC0-1.0
 keywords:
   - brain-computer interface

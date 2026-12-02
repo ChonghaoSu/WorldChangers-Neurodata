@@ -1,5 +1,7 @@
 # WorldChangers NeuroData — Open BCI & Neural Dataset Catalog
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24737202.svg)](https://doi.org/10.5281/zenodo.24737202)
+
 A curated, machine-readable catalog of public neural datasets for BCI,
 neurotechnology, and computational neuroscience.
 
