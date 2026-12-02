@@ -5,6 +5,7 @@ import { fileURLToPath } from "node:url";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const catalogPath = path.join(root, "catalog", "datasets.json");
 const categoryDir = path.join(root, "catalog", "categories");
+const readmePath = path.join(root, "README.md");
 const datasets = JSON.parse(fs.readFileSync(catalogPath, "utf8"));
 
 function categorySlug(category) {
@@ -16,6 +17,31 @@ function categorySlug(category) {
 
 function compareStrings(left, right) {
   return left < right ? -1 : left > right ? 1 : 0;
+}
+
+function markdownCell(value) {
+  return String(value).replaceAll("|", "\\|").replaceAll("\n", " ");
+}
+
+function buildDatasetTable(entries) {
+  const rows = [...entries]
+    .sort((left, right) => compareStrings(left.title, right.title))
+    .map((dataset) => {
+      const title = markdownCell(dataset.title);
+      const category = markdownCell(dataset.category);
+      const modalities = markdownCell(dataset.modalities.join(", "));
+      const population = markdownCell(
+        `${dataset.population.count} ${dataset.population.unit}`,
+      );
+      const license = markdownCell(dataset.license.name);
+      return `| [${title}](${dataset.source.url}) | ${category} | ${modalities} | ${population} | ${license} |`;
+    });
+
+  return [
+    "| Dataset | Category | Modalities | Population | License |",
+    "| --- | --- | --- | ---: | --- |",
+    ...rows,
+  ].join("\n");
 }
 
 const byCategory = new Map();
@@ -70,3 +96,23 @@ fs.writeFileSync(
   path.join(root, "catalog", "index.json"),
   `${JSON.stringify(index, null, 2)}\n`,
 );
+
+const tableStart = "<!-- BEGIN GENERATED DATASET TABLE -->";
+const tableEnd = "<!-- END GENERATED DATASET TABLE -->";
+const readme = fs.readFileSync(readmePath, "utf8");
+const startIndex = readme.indexOf(tableStart);
+const endIndex = readme.indexOf(tableEnd);
+
+if (startIndex === -1 || endIndex === -1 || endIndex < startIndex) {
+  throw new Error("README dataset table markers are missing or out of order");
+}
+
+const generatedTable = `${tableStart}
+${buildDatasetTable(datasets)}
+${tableEnd}`;
+const nextReadme =
+  readme.slice(0, startIndex) +
+  generatedTable +
+  readme.slice(endIndex + tableEnd.length);
+
+fs.writeFileSync(readmePath, nextReadme);

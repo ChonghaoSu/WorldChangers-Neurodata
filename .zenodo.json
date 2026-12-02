@@ -1,0 +1,21 @@
+{
+  "title": "WorldChangers NeuroData — Open BCI & Neural Dataset Catalog",
+  "description": "A curated, machine-readable catalog of public neural datasets for brain-computer interfaces, neurotechnology, and computational neuroscience.",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc0-1.0",
+  "creators": [
+    {
+      "name": "WorldChangers"
+    }
+  ],
+  "keywords": [
+    "brain-computer interface",
+    "BCI",
+    "EEG",
+    "iEEG",
+    "neural datasets",
+    "neurotechnology",
+    "open data"
+  ]
+}

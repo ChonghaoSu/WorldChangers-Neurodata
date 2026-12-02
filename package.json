@@ -7,7 +7,7 @@
   "scripts": {
     "build:indexes": "node scripts/build-indexes.mjs",
     "validate": "node scripts/validate-catalog.mjs",
-    "test": "npm run build:indexes && npm run validate && git diff --exit-code -- catalog/index.json catalog/categories"
+    "test": "npm run build:indexes && npm run validate && git diff --exit-code -- README.md catalog/index.json catalog/categories"
   },
   "engines": {
     "node": ">=20"
